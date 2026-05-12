@@ -1,0 +1,25 @@
+# Compiled binaries
+builds/
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Go test/build artifacts
+*.test
+*.out
+GhostPing
+ghostping
+
+# IDE / editor
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local test scratch (uncomment if you don't want to publish test data)
+# test_data/
